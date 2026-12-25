@@ -1,8 +1,10 @@
-# Publish only the bilingual methods overview and reviewed aggregate figures.
+# Allow only reviewed source, documentation and aggregate figures.
 /*
 !/.gitignore
 !/README.md
 !/README_zh.md
+!/matched_filter.py
+!/test_matched_filter.py
 !/figures/
 /figures/*
 !/figures/historical-roc.png
