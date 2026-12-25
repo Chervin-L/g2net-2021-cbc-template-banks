@@ -1,0 +1,10 @@
+# Publish only the bilingual methods overview and reviewed aggregate figures.
+/*
+!/.gitignore
+!/README.md
+!/README_zh.md
+!/figures/
+/figures/*
+!/figures/historical-roc.png
+!/figures/paired-recovery.png
+!/figures/template-overlap.png
